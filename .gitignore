@@ -1,0 +1,30 @@
+# Virtual Environment
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+
+# VS Code
+.vscode/
+
+# Streamlit
+.streamlit/
+
+# Database
+*.db
+
+# Logs
+*.log
+
+# Environment variables
+.env
+
+# PostgreSQL temporary files
+pgvector/
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
